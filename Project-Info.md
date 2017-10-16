@@ -74,7 +74,7 @@ Design the layout of the list. (Haris)
 Adjust stats to see highest and lowest. (Haris)
 
 ID: 10
-Story: As an administrator, I would want to get notifications for any website issues so that I can troubleshoot and resolve them.
+Story: As an administrator, I would want to get e-mail notifications for any website issues so that I can troubleshoot and resolve them.
 Story Priority: High
 Story Points: 9
 Story Status List: 
